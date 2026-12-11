@@ -2,7 +2,7 @@
    "api_versions": {
       "v1": {
          "url": "_v1/asset-index.json",
-         "hash": "SHA256:f1bca5d087428cf4a6f9473499d91ce4b0a4302467c731f4802db9eea0631e70"
+         "hash": "SHA256:4e41de3d78367be1dd7680532928c2fcbdec1560e2aaec2f54f725994f01d9fe"
       }
    },
    "name": "StageMaker",
