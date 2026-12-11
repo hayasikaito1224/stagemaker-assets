@@ -1,0 +1,14 @@
+{
+   "api_versions": {
+      "v1": {
+         "url": "_v1/asset-index.json",
+         "hash": "SHA256:f1bca5d087428cf4a6f9473499d91ce4b0a4302467c731f4802db9eea0631e70"
+      }
+   },
+   "name": "StageMaker",
+   "contact": {
+      "name": "Your Name",
+      "url": "https://example.org/",
+      "email": "example@example.org"
+   }
+}

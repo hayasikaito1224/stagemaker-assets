@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "asset_size_bytes": 248168364,
+  "asset_count": 340,
+  "file_count": 340,
+  "pages": [
+    {
+      "url": "_v1/assets-00000.json",
+      "hash": "SHA256:cbfd58f47495c31415026558d403de8589e6adbd751d59eff2b000e8fc53696b"
+    }
+  ],
+  "catalogs": [
+    {
+      "path": "\u5bb6\u5177",
+      "uuids": [
+        "6bc335cb-048e-5c74-8047-8474866c48cc"
+      ],
+      "simple_name": "\u5bb6\u5177"
+    },
+    {
+      "path": "\u5c0f\u7269\u30fb\u98df\u3079\u7269",
+      "uuids": [
+        "06c131d3-4604-5498-847a-d88e1cec65d3"
+      ],
+      "simple_name": "\u5c0f\u7269\u30fb\u98df\u3079\u7269"
+    }
+  ]
+}
